@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif
+}
+body{
+     background-color: #222;
+   background-image: url("wea.jpg");
+   background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    backface-visibility: 0.5;
+}
+.card{
+width:90%;
+max-width: 470px;
+border: 2px solid wheat;
+background-color: #8A244B;
+  color: white;
+  margin: 100px auto 0 auto;
+  padding: 40px 35px;
+  text-align: center;
+  border-radius:20px ;
+}
+.search{
+    width: 100%;  
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.search input{
+    border: 0;
+    outline: 0;
+    height: 60px;
+    margin-right: 16px;
+    padding: 10px 25px;
+    border: 2px solid #285A48;
+    border-radius: 30px;
+    flex: 1;
+    font-size: 19px;
+    
+
+}
+.search input:hover{
+    border: 1px solid #408A71;
+}
+.search button{
+      border: 0;
+      outline: 0;
+      height: 60px;
+      width: 60px;
+      border-radius: 50%;
+      cursor: pointer;
+}
+.search img{
+    width: 25px;
+}
+.search button:hover{
+   
+    background-color: white;
+}
+.details{
+    display: flex;
+    justify-content: space-between;
+    padding:0 30px;
+    align-items: center;
+    margin-top: 40px;
+    
+}
+
+.colu{
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-align: left;
+}
+.colu img{
+    width:40px;
+    margin-right:10px ;
+}
+
+.humidity,.speed{
+    font-weight: 500;
+    font-size: 28px;
+    color: yellow;
+    margin-top: -10px;
+}
+.weather{
+    display: none;
+}
+.error {
+    font-size: 15px;
+    text-align: left;
+    color:red;
+    display: none;
+}
